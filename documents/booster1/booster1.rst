@@ -1,6 +1,6 @@
 .. _booster1:
 
-CAPP Camp Booster #1: Using Upstream Repositories
+Booster #1: Using Upstream Repositories
 =================================================
 
 There are at least two ways for an instructor to provide starter code

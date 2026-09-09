@@ -1,6 +1,6 @@
 .. _booster2:
 
-CAPP Camp Booster #2: Working in Pairs and Resolving Merge Conflicts
+Booster #2: Working in Pairs and Resolving Merge Conflicts
 ====================================================================
 
 In CAPP 30121, you will have a chance to work in pairs for some
@@ -58,15 +58,15 @@ You will be asked to select an role, choose the 'Maintain' option which will gra
 
 **Person B Only**
 
-After your partner creates the repository on GitHub, Person B will receive an
-invite. This should show up in your email and GitHub notifications, it can also be seen
+Person B will receive an invite.
+This should show up in your email and GitHub notifications, it can also be seen
 by navigating to the repository URL (Person A should be able to provide).
 
 Set up the Repository: Person B only
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 **These steps are done only by Person B.**  Person A will have to wait for
-a few minutes, while Person A sets up the repository.
+a few minutes, while Person B sets up the repository.
 
 *In the future either person could do these steps, we are having Person B take the lead here to give both team members some practice.*
 
@@ -74,9 +74,9 @@ a few minutes, while Person A sets up the repository.
 
 Person B should create a directory for their local copy of the repository.
 The directory should be named
-``~/capp-camp-files/booster-2-TEAM_NAME``, where ``TEAM_NAME`` is
+``~/capp-camp-files/booster2-TEAM_NAME``, where ``TEAM_NAME`` is
 replaced by the team's name (for example, ``amr`` would create a
-directory named ``~/capp-camp-files/booster-2-amr-borja``).
+directory named ``~/capp-camp-files/booster2-amr-borja``).
 
 After creating the directory, Person B should use ``cd`` to navigate to it.
 
@@ -127,7 +127,7 @@ Person B should run the following command to make this connection
 
 ::
 
-    $ git remote add origin git@github.com:uchicago-capp-camp-2026/booster-2-TEAM_NAME.git
+    $ git remote add origin git@github.com:uchicago-capp-camp-2026/booster2-TEAM_NAME.git
 
 Remember to replace ``TEAM_NAME`` with the team's name.
 
@@ -148,7 +148,7 @@ Once that is done, Person B push the current commit to GitHub:
 
     $ git push -u origin main
     
-To verify that this step worked properly, either person can open a browser window to view https://github.com/uchicago-capp-camp-2026/booster-2-TEAM_NAME where TEAM_NAME is replaced by the team's name. Do you see the expected files? (If you are returning to a previously open browser window, you may have to reload the page to see the new files.)
+To verify that this step worked properly, either person can open a browser window to view https://github.com/uchicago-capp-camp-2026/booster2-TEAM_NAME where TEAM_NAME is replaced by the team's name. Do you see the expected files? (If you are returning to a previously open browser window, you may have to reload the page to see the new files.)
 
 Also, Person B should run:
 
@@ -156,7 +156,7 @@ Also, Person B should run:
    
     $ git status
 
-in their ``booster-2-TEAM_NAME`` directory.
+in their ``booster2-TEAM_NAME`` directory.
 
 The result should be:
 
@@ -184,12 +184,12 @@ Once they are in their ``camp-camp-files`` directory, Person A should run:
 
 ::
 
-   $ git clone git@github.com:uchicago-capp-camp-2026/booster-2-TEAM_NAME.git
+   $ git clone git@github.com:uchicago-capp-camp-2026/booster2-TEAM_NAME.git
 
 where ``TEAM_NAME`` is replaced by the team's name.
 
 Person A should then use ``cd`` to navigate to their
-``booster-2-TEAM_NAME`` directory.
+``booster2-TEAM_NAME`` directory.
 
 **Both members of the team should now have identical copies of the
 repository.  If not, please ask for help.**
@@ -277,31 +277,31 @@ Pair programming is one common way for a team to work.  One person
 "drives" and the other person reviews the code as it is written, both
 people contribute ideas and help with debugging.
 
-Person B should drive for this part, since they had less to do in
+Person A should drive for this part, since they had less to do in
 Part 1.  **Both partners should contribute suggestions.**
 
 For this part, your goal is to work together to find a few errors that
 we added to the code.  The errors are similar to those you have seen
 in previous labs: syntax errors, indentation errors, name errors, etc.
 
-Once the code is working, Person B should create a commit and push it
+Once the code is working, Person A should create a commit and push it
 to GitHub.
 
 Both partners should look at the repository on GitHub (see
-``https://github.com/uchicago-capp-camp-2026/booster-2-TEAM_NAME``,
+``https://github.com/uchicago-capp-camp-2026/booster2-TEAM_NAME``,
 where ``TEAM_NAME`` is replaced by the team's name).
 
-They should see the changes that the team made.  If not, Person B
+They should see the changes that the team made.  If not, Person A
 should run ``git status`` to verify that they included the team's
 changes in the commit and pushed it to GitHub.
 
-Person A should now try running their version of ``scramble.py``.  Do
+Person B should now try running their version of ``scramble.py``.  Do
 they have the corrected version?
 
 No!  Why not?  Because their repository is no longer in sync with
 either GitHub or with their partner's local version.
 
-To fix this problem, Person A should run ``git pull``, which will pull
+To fix this problem, Person B should run ``git pull``, which will pull
 the changes from GitHub into their local copy.  If all went well, the
 output of this command will be similar to:
 
@@ -313,7 +313,7 @@ output of this command will be similar to:
    remote: Compressing objects: 100% (1/1), done.
    remote: Total 3 (delta 2), reused 3 (delta 2), pack-reused 0 (from 0)
    Unpacking objects: 100% (3/3), 280 bytes | 5.00 KiB/s, done.
-   From github.com:uchicago-capp-camp-2026/booster-2-amr-borja
+   From github.com:uchicago-capp-camp-2026/booster2-amr-borja
       47b89f9..d8db845  main       -> origin/main
    Updating 47b89f9..d8db845
    Fast-forward
@@ -352,7 +352,7 @@ will fail with an error of the form:
     $ git push
     To github.com:ar0r/booster2.git
      ! [rejected]        main -> main (fetch first)
-    error: failed to push some refs to 'git@github.com:uchicago-capp-camp-2026/booster-2-amr-borja.git'
+    error: failed to push some refs to 'git@github.com:uchicago-capp-camp-2026/booster2-amr-borja.git'
     hint: Updates were rejected because the remote contains work that you do
     hint: not have locally. This is usually caused by another repository pushing
     hint: to the same ref. You may want to first integrate the remote changes
@@ -445,7 +445,7 @@ message:
     remote: Compressing objects: 100% (1/1), done.
     remote: Total 3 (delta 2), reused 3 (delta 2), pack-reused 0 (from 0)
     Unpacking objects: 100% (3/3), 293 bytes | 5.00 KiB/s, done.
-    From github.com:uchicago-capp-camp-2026/booster-2-amr-borja
+    From github.com:uchicago-capp-camp-2026/booster2-amr-borja
        5ecd2a3..3caf9fb  main       -> origin/main
     Auto-merging scramble.py
     CONFLICT (content): Merge conflict in scramble.py
@@ -612,7 +612,7 @@ Survey
 ------
 
 Before you head out, please take a few minutes to complete this short
-`survey <https://forms.gle/VqUGyszF7qG14HEF9>`__ about your experience
+`survey <https://forms.gle/eVUFArJFwTsWqqHf9>`__ about your experience
 in CAPP Camp.  The information you provide will help guide us as we
 work to improve CAPP Camp for next year's incoming students.
 
